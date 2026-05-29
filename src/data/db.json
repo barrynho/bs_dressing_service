@@ -1,0 +1,316 @@
+{
+  "products": [
+    {
+      "id": "prod-1",
+      "name": "Cuisine Moderne 'Onyx & Gold'",
+      "category": "Cuisine",
+      "price": 4500000,
+      "discountPercent": 10,
+      "description": "Une cuisine haut de gamme mariant le noir onyx mat et des touches de laiton doré. Plan de travail en quartz blanc Calacatta veiné or. Équipée d'un îlot central avec rangements motorisés, éclairage LED intégré sous les meubles et robinetterie de prestige en or brossé. Un chef-d'œuvre de design et de technologie culinaire pour votre intérieur.",
+      "materials": [
+        "Bois MDF hydrofuge",
+        "Quartz Calacatta",
+        "Laiton brossé"
+      ],
+      "dimensions": "420 x 240 x 95 cm",
+      "colors": [
+        "Noir Onyx",
+        "Blanc Quartz",
+        "Or Brossé"
+      ],
+      "stock": 5,
+      "rating": 4.9,
+      "images": [
+        "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1565538810844-1e119d82a221?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "reviews": [
+        {
+          "user": "Alexandre M.",
+          "rating": 5,
+          "comment": "Absolument spectaculaire ! BS Dressing a transformé notre maison avec cette cuisine. Les finitions sont parfaites."
+        },
+        {
+          "user": "Sophie L.",
+          "rating": 4.8,
+          "comment": "La qualité du quartz est exceptionnelle, le design or brossé est sublime."
+        }
+      ]
+    },
+    {
+      "id": "prod-2",
+      "name": "Dressing Walk-In 'Haussmann'",
+      "category": "Dressing",
+      "price": 3800000,
+      "discountPercent": 15,
+      "description": "Dressing sur mesure de style Haussmannien. Portes vitrées fumées avec profilés métalliques noirs fins, éclairage LED intelligent par capteur de mouvement intégré dans chaque montant de penderie, tiroirs en cuir cousu main et porte-pantalons extractibles. Un espace luxueux pensé pour organiser votre garde-robe avec un raffinement sans égal.",
+      "materials": [
+        "Chêne massif",
+        "Verre fumé",
+        "Acier thermolaqué",
+        "Cuir noir"
+      ],
+      "dimensions": "360 x 220 x 250 cm",
+      "colors": [
+        "Chêne Naturel",
+        "Noir Anthracite"
+      ],
+      "stock": 3,
+      "rating": 5,
+      "images": [
+        "https://images.unsplash.com/photo-1558882224-cca166733365?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1616046229478-9901c5536a45?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "reviews": [
+        {
+          "user": "Camille D.",
+          "rating": 5,
+          "comment": "Un vrai dressing de palace. Le détecteur LED fonctionne parfaitement, les tiroirs en cuir sont un délice."
+        }
+      ]
+    },
+    {
+      "id": "prod-3",
+      "name": "Meuble TV Mural 'Céleste'",
+      "category": "Meuble TV",
+      "price": 1250000,
+      "discountPercent": 0,
+      "description": "Ensemble meuble TV suspendu avec panneau arrière en marbre blanc effet bookmatch, tasseaux de bois de noyer naturel disposés de façon asymétrique, et niches de rangement à portes push-pull en or métallique. Il dissimule entièrement la connectique et intègre un bandeau LED RGB commandable par smartphone.",
+      "materials": [
+        "Noyer naturel",
+        "Effet Marbre Blanc",
+        "MDF laqué"
+      ],
+      "dimensions": "280 x 45 x 180 cm",
+      "colors": [
+        "Noyer",
+        "Marbre Blanc",
+        "Or Satiné"
+      ],
+      "stock": 8,
+      "rating": 4.7,
+      "images": [
+        "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "reviews": [
+        {
+          "user": "Marc T.",
+          "rating": 4.5,
+          "comment": "Très beau rendu, le marbre est très réaliste et le rétroéclairage LED est parfait pour les soirées cinéma."
+        }
+      ]
+    },
+    {
+      "id": "prod-4",
+      "name": "Lit Premium 'Nuit Étoilée'",
+      "category": "Chambre",
+      "price": 1800000,
+      "discountPercent": 5,
+      "description": "Lit king size avec tête de lit capitonnée en velours haut de gamme, encadrée de bandes en laiton doré brossé et d'appliques liseuses intégrées. Comprend le sommier tapissier renforcé et deux tables de chevet assorties suspendues avec tiroir à fermeture amortie.",
+      "materials": [
+        "Structure Hêtre",
+        "Velours Royal",
+        "Laiton"
+      ],
+      "dimensions": "210 x 230 x 140 cm",
+      "colors": [
+        "Bleu Nuit",
+        "Gris Quartz",
+        "Vert Émeraude"
+      ],
+      "stock": 4,
+      "rating": 4.8,
+      "images": [
+        "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "reviews": [
+        {
+          "user": "Patricia K.",
+          "rating": 5,
+          "comment": "Un confort absolu et une esthétique qui en impose. La tête de lit est majestueuse."
+        }
+      ]
+    },
+    {
+      "id": "prod-5",
+      "name": "Bureau de Direction 'Vanguard'",
+      "category": "Bureau",
+      "price": 1450000,
+      "discountPercent": 12,
+      "description": "Table de bureau de direction haut de gamme à la forme sculpturale. Plateau en placage de bois d'ébène avec sous-main en cuir pleine fleur intégré, structure de support en acier doré poli miroir et bloc de tiroirs sécurisé par code numérique. Conçu pour inspirer l'autorité et le raffinement.",
+      "materials": [
+        "Placage Ébène",
+        "Cuir véritable",
+        "Acier poli"
+      ],
+      "dimensions": "200 x 95 x 75 cm",
+      "colors": [
+        "Ébène foncé",
+        "Laiton Poli"
+      ],
+      "stock": 2,
+      "rating": 4.9,
+      "images": [
+        "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "reviews": []
+    },
+    {
+      "id": "prod-6",
+      "name": "Bibliothèque Modulaire 'Symmetry'",
+      "category": "Rangement",
+      "price": 2100000,
+      "discountPercent": 0,
+      "description": "Grande bibliothèque murale modulaire avec étagères fines en métal doré, montants en chêne noir et casiers fermés asymétriques laqués blanc mat. Intègre des spots LED directionnels pour mettre en valeur vos livres, objets d'art et souvenirs précieux.",
+      "materials": [
+        "Chêne teinté noir",
+        "Acier doré",
+        "Verre"
+      ],
+      "dimensions": "320 x 40 x 220 cm",
+      "colors": [
+        "Chêne Noir",
+        "Or",
+        "Blanc"
+      ],
+      "stock": 6,
+      "rating": 4.6,
+      "images": [
+        "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "reviews": [
+        {
+          "user": "Isabelle V.",
+          "rating": 4.6,
+          "comment": "Très belle bibliothèque modulaire, l'éclairage LED change tout."
+        }
+      ]
+    },
+    {
+      "id": "prod-7",
+      "name": "Table de Salon 'Orbite'",
+      "category": "Salon",
+      "price": 850000,
+      "discountPercent": 20,
+      "description": "Ensemble de 3 tables basses gigognes circulaires aux hauteurs décalées. Plateaux en marbre noir de Marquina, marbre blanc de Carrare et chêne massif sauvage, montés sur des structures fines en acier noir mat et doré. Un design polyvalent qui apporte du rythme à votre salon.",
+      "materials": [
+        "Marbre Marquina",
+        "Marbre Carrare",
+        "Chêne",
+        "Acier"
+      ],
+      "dimensions": "Diamètres 80 / 60 / 40 cm",
+      "colors": [
+        "Noir Marbre",
+        "Blanc Marbre",
+        "Chêne"
+      ],
+      "stock": 12,
+      "rating": 4.9,
+      "images": [
+        "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "reviews": [
+        {
+          "user": "Lucas P.",
+          "rating": 5,
+          "comment": "Magnifique set de tables. Le rendu des trois marbres et bois différents est somptueux."
+        }
+      ]
+    },
+    {
+      "id": "prod-8",
+      "name": "Armoire Vestiaire 'Elegance'",
+      "category": "Rangement",
+      "price": 1600000,
+      "discountPercent": 0,
+      "description": "Meuble d'entrée d'une élégance absolue. Intègre une penderie invisible, un banc d'assise en velours beige pour se chausser avec tiroirs dessous, et des étagères ouvertes rétroéclairées pour la décoration. Façade laquée mate blanc chaud et détails dorés.",
+      "materials": [
+        "MDF laqué",
+        "Velours",
+        "Laiton"
+      ],
+      "dimensions": "180 x 50 x 230 cm",
+      "colors": [
+        "Blanc Chaud / Beige",
+        "Or"
+      ],
+      "stock": 4,
+      "rating": 4.8,
+      "images": [
+        "https://images.unsplash.com/photo-1616046229478-9901c5536a45?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "reviews": []
+    }
+  ],
+  "users": [
+    {
+      "id": "user-admin",
+      "email": "admin@bsdressing.com",
+      "password": "adminpassword",
+      "name": "Directeur BS",
+      "role": "admin"
+    },
+    {
+      "id": "user-client-1",
+      "email": "client@gmail.com",
+      "password": "clientpassword",
+      "name": "Marc Ondo",
+      "role": "customer"
+    },
+    {
+      "id": "user-1779975122605",
+      "role": "customer",
+      "name": "admin@bsdressing.com",
+      "email": "barrycreed9@gmail.com",
+      "password": "adminpassword"
+    }
+  ],
+  "orders": [
+    {
+      "id": "order-1",
+      "userEmail": "client@gmail.com",
+      "date": "2026-05-27T14:32:00.000Z",
+      "items": [
+        {
+          "id": "prod-3",
+          "name": "Meuble TV Mural 'Céleste'",
+          "price": 1250000,
+          "quantity": 1,
+          "image": "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1200&q=80"
+        }
+      ],
+      "subtotal": 1250000,
+      "shipping": 50000,
+      "tax": 225000,
+      "total": 1525000,
+      "paymentMethod": "Mobile Money",
+      "status": "Payé",
+      "deliveryStatus": "En cours de livraison",
+      "shippingAddress": {
+        "fullName": "Marc Ondo",
+        "phone": "+241 77 12 34 56",
+        "city": "Libreville",
+        "address": "Quartier Sablière, Villa 42"
+      }
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg-1780041044892",
+      "date": "2026-05-29T07:50:44.892Z",
+      "name": "jean de Dieu ",
+      "email": "barrycreed9@gmail.com",
+      "phone": "076471085",
+      "subject": "Dressing sur Mesure",
+      "message": "je veux etre livre aujourd'hui je suis au pk8 au niveau des deux ecoles "
+    }
+  ]
+}
